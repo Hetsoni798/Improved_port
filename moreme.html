@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>More About Het Soni</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    :root { --bg:#0d0f14;--surface:#1a1e28;--border:#252935;--accent:#4ade80;--accent2:#38bdf8;--text:#e8eaf0;--muted:#8892a4; }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--text);font-family:'Syne',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 5%;}
+    .card{max-width:560px;width:100%;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:48px;text-align:center;}
+    .avatar{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);margin:0 auto 20px;display:block;}
+    .name{font-size:1.4rem;font-weight:800;margin-bottom:4px;}
+    .role{font-family:'Space Mono',monospace;font-size:0.78rem;color:var(--accent);letter-spacing:0.08em;margin-bottom:28px;}
+    .bio{color:var(--muted);line-height:1.75;font-size:0.97rem;margin-bottom:28px;}
+    .bio strong{color:var(--text);}
+    .stack{font-family:'Space Mono',monospace;font-size:0.72rem;color:var(--muted);line-height:2;}
+    .stack span{display:inline-block;margin:3px 5px;background:var(--bg);border:1px solid var(--border);border-radius:100px;padding:3px 12px;color:var(--text);}
+    .back{display:inline-flex;align-items:center;gap:6px;margin-top:32px;font-family:'Space Mono',monospace;font-size:0.78rem;color:var(--muted);text-decoration:none;transition:color 0.2s;}
+    .back:hover{color:var(--accent);}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="goapic.jpg" alt="Het Soni" class="avatar" />
+    <div class="name">Het Soni</div>
+    <div class="role">// BSc Data Science &middot; 6th Semester &middot; Karnavati University</div>
+    <p class="bio">
+      Currently studying at <strong>Karnavati University</strong>, Gandhinagar.<br /><br />
+      Building <strong>seamless web experiences</strong> and <strong>data-driven applications</strong>,
+      focused on speed, accessibility, and user delight. Passionate about making
+      complex data <strong>simple and beautiful</strong> through visualization and storytelling.
+    </p>
+    <div class="stack">
+      <strong style="color:var(--text);display:block;margin-bottom:8px;font-size:0.8rem;">Tech Stack</strong>
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+      <span>Python</span><span>Pandas</span><span>Scikit-learn</span>
+      <span>Java</span><span>C++</span><span>MySQL</span>
+    </div>
+    <a class="back" href="index.html">&#8592; Back to Portfolio</a>
+  </div>
+</body>
+</html>

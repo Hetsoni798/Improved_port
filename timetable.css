@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap');
+:root {
+  --bg: #0d0f14; --bg2: #13161e; --surface: #1a1e28;
+  --border: #252935; --accent: #4ade80; --accent2: #38bdf8;
+  --text: #e8eaf0; --muted: #8892a4;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: 'Syne', sans-serif;
+  padding: 40px 5%;
+}
+h1 {
+  font-size: 2rem; font-weight: 800; margin-bottom: 8px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.subtitle {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem; color: var(--muted);
+  margin-bottom: 32px; letter-spacing: 0.06em;
+}
+.table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; min-width: 700px; }
+thead th {
+  background: var(--surface);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem; letter-spacing: 0.06em;
+  color: var(--muted); padding: 14px 12px;
+  text-align: center; border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+thead th:first-child { color: var(--accent); text-align: left; }
+tbody td {
+  padding: 12px; text-align: center;
+  font-size: 0.82rem; border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle; color: var(--text);
+  transition: background 0.2s;
+}
+tbody td:first-child {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem; font-weight: 700;
+  color: var(--accent); text-align: left; padding-left: 16px;
+  background: var(--bg2);
+}
+tbody tr:hover td { background: rgba(74,222,128,0.04); }
+td[rowspan] { background: rgba(56,189,248,0.06) !important; color: var(--accent2); font-weight: 700; font-size: 0.78rem; }
+tbody tr:last-child td { border-bottom: none; }
+a.back { display: inline-flex; align-items: center; gap: 8px; margin-top: 32px; font-family: 'Space Mono', monospace; font-size: 0.78rem; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+a.back:hover { color: var(--accent); }

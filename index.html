@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Het Soni | BSc Data Science</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header id="navbar">
+    <div class="nav-brand"><span class="brand-dot"></span>Het Soni</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="marksheet.html" target="_blank">Marksheet</a>
+      <a href="timetable.html" target="_blank">Timetable</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-tag"><span class="tag-dot"></span> BSc(hons) Data Science &middot; Sem 6</p>
+      <h1>Hi, I'm<br /><span class="name-highlight">Het Soni</span></h1>
+      <p class="hero-sub">Turning raw data into <em>meaningful stories</em> &mdash;<br />one model, one visualization at a time.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="moreme.html" target="_blank" class="btn-outline">More About Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="data-card">
+        <div class="dc-label">Model Accuracy</div>
+        <div class="dc-val">94.3%</div>
+        <div class="dc-bar"><div class="dc-fill" style="width:94.3%"></div></div>
+      </div>
+      <div class="data-card">
+        <div class="dc-label">CGPA</div>
+        <div class="dc-val">7.09</div>
+        <div class="dc-bar"><div class="dc-fill" style="width:70.9%"></div></div>
+      </div>
+      <div class="data-card">
+        <div class="dc-label">Projects Done</div>
+        <div class="dc-val">10+</div>
+        <div class="dc-bar"><div class="dc-fill" style="width:80%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-img-wrap">
+        <img src="ProfPic.jpeg" alt="Het Soni" />
+        <div class="img-badge"><i class="fa-solid fa-chart-line"></i> Data Scientist in Training</div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">// about me</p>
+        <h2>Curious mind,<br />data-driven approach.</h2>
+        <p>I'm a <strong>6th semester BSc Data Science</strong> student at <strong>Karnavati University, Gandhinagar</strong>. I love finding patterns where others see noise — whether it's building ML models, crafting dashboards, or writing clean Python pipelines.</p>
+        <p>When I'm not training models, I explore web development to make data <em>accessible and visual</em> for everyone.</p>
+        <div class="stats-row">
+          <div class="stat"><span class="stat-num">6th</span><span class="stat-lab">Semester</span></div>
+          <div class="stat"><span class="stat-num" data-val="7.09">7.09</span><span class="stat-lab">CGPA</span></div>
+          <div class="stat"><span class="stat-num">10+</span><span class="stat-lab">Projects</span></div>
+        </div>
+        <div class="about-actions">
+          <a href="https://drive.google.com/uc?export=download&id=1X9j-Vo6f60YXVwdlOkkQ3c3pv4NdU9Q6" class="btn-primary" target="_blank">
+          <i class="fa-solid fa-download"></i> Resume
+          </a>
+          <a href="marksheet.html" target="_blank" class="btn-outline">View Marksheet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-inner column">
+      <p class="section-label center">// skills &amp; tools</p>
+      <h2 class="center">What I work with</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-brain"></i> Data Science &amp; ML</h4>
+          <div class="skill-tags">
+            <span>Python</span><span>Pandas</span><span>NumPy</span>
+            <span>Scikit-learn</span><span>Matplotlib</span><span>Seaborn</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-database"></i> Databases</h4>
+          <div class="skill-tags"><span>MySQL</span><span>SQL</span></div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-code"></i> Web Development</h4>
+          <div class="skill-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-laptop-code"></i> Programming</h4>
+          <div class="skill-tags"><span>Python</span><span>Java (OOP)</span><span>C++</span></div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-wrench"></i> Tools</h4>
+          <div class="skill-tags">
+            <span>Git</span><span>Jupyter Notebook</span><span>VS Code</span><span>Google Colab</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-spinner"></i> Currently Learning</h4>
+          <div class="skill-tags learning">
+            <span>Deep Learning</span><span>Tableau</span><span>Power BI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-inner column">
+      <p class="section-label center">// projects</p>
+      <h2 class="center">Things I've built</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-tag">Machine Learning</div>
+          <h3>Project-II (Sem 4)</h3>
+          <p>Applied ML classification algorithms to a real-world dataset. Implemented full pipeline with preprocessing, training and evaluation using scikit-learn.</p>
+          <div class="project-meta">
+            <span><i class="fa-brands fa-python"></i> Python</span>
+            <span><i class="fa-solid fa-robot"></i> Scikit-learn</span>
+          </div>
+          <div class="project-grade">Grade: <strong>AB</strong></div>
+        </div>
+        <div class="project-card">
+          <div class="project-tag">Web Development</div>
+          <h3>Personal Portfolio</h3>
+          <p>Built this portfolio from scratch using HTML, CSS and JavaScript to display academic work, skills, and projects in a clean interface.</p>
+          <div class="project-meta">
+            <span><i class="fa-brands fa-html5"></i> HTML/CSS</span>
+            <span><i class="fa-brands fa-js"></i> JavaScript</span>
+          </div>
+          <a href="#" class="project-link">View Code <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="project-card">
+          <div class="project-tag">Start-Up</div>
+          <h3>Start-Up Project</h3>
+          <p>University incubation initiative. Designed a tech-based solution addressing a local challenge, from ideation through pitch and basic prototyping.</p>
+          <div class="project-meta">
+            <span><i class="fa-solid fa-lightbulb"></i> Ideation</span>
+            <span><i class="fa-solid fa-chart-pie"></i> Analytics</span>
+          </div>
+          <div class="project-grade">Grade: <strong>BB</strong></div>
+        </div>
+        <div class="project-card add-card">
+          <div class="project-tag">CRUD application</div>
+          <h3>Manage Personal Data Records</h3>
+          <p>web-based CRUD application that allows users to create, view, update, and delete records. Built to demonstrate full-stack development skills and efficient data handling.</p>
+          <div class="project-meta">
+            <span><i class="fa-brands fa-html5"></i> HTML/CSS</span>
+            <span><i class="fa-brands fa-js"></i> JavaScript</span>
+            <a href="https://hetsoni798.github.io/CRUD-app/" 
+            class="btn-primary" target="_blank">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <p class="section-label">// let's connect</p>
+        <h2>Get in touch</h2>
+        <p>Open to internships, freelance data projects &amp; collaborations!</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:sonihet889@gmail.com" class="contact-pill"><i class="fa-solid fa-envelope"></i> sonihet889@gmail.com</a>
+        <a href="https://www.linkedin.com/in/het-soni-0a6040224" target="_blank" class="contact-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/hetsoni798" target="_blank" class="contact-pill"><i class="fa-brands fa-github"></i> GitHub</a>
+      </div>
+    </div>
+    <p class="footer-copy">&#169; 2025 Het Soni &mdash; BSc Data Science, Karnavati University</p>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    const ham = document.getElementById('hamburger');
+    const nav = document.querySelector('nav');
+    ham.addEventListener('click', () => { nav.classList.toggle('open'); ham.classList.toggle('active'); });
+    const sections = document.querySelectorAll('section, footer');
+    const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.08 });
+    sections.forEach(s => obs.observe(s));
+  </script>
+</body>
+</html>
